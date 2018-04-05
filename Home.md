@@ -10,7 +10,7 @@ A typical workflow looks like this:
 This scenario shows 2 topics with 2 workers each.
 2 workers have successfully finished their work, one has a technical problem and one has detected a processual problem - perhaps the state of the data does not fit to the expected state in the process.
 
-We have 4 different communications with Camunda to do:
+We have 5 different communications with Camunda to do:
 * Fetching tasks and lock them for the current worker to prevent parallel processing of the same task.
 * When finished the task successfully the worker have to complete the task.
 * When detecting a technical problem the worker have to send a message about the failure.
