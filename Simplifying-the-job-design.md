@@ -10,6 +10,10 @@ For every communication we have a dedicated component which includes all functio
 The extract variable function is integrated in the tCamundaExtTaskFetchAndLock component.
 The retry function and the repeat function is also included.
 
-|Kind of request|Component|
----------------------------
-|Fetch and Lock | tCamundaExtTaskFetchAndLock|
+|Kind of request|Component                  |
+|---------------|---------------------------|
+|Fetch and Lock |tCamundaExtTaskFetchAndLock|
+|Complete       |tCamundaExtTaskComplete    |
+|Failure        |tCamundaExtTaskFailure     |
+|BPMN Error     |tCamundaExtTaskBpmnError   |
+|unlock         |tCamundaExtTaskUnlock      |
