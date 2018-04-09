@@ -7,5 +7,7 @@ This is the same job using the tCamunda* components:
 ![Talend job design working with external task now](https://github.com/jlolling/talendcomp_tCamundaExtTask/blob/master/doc/tCamundaExtTask_real_live_job_now.png)
 
 For every communication we have a dedicated component which includes all functionality.
+The extract variable function is integrated in the tCamundaExtTaskFetchAndLock component.
+The retry function and the repeat function is also included.
 
 
