@@ -1,1 +1,5 @@
 The communication to Camunda BPMN related to external task is actually quite simple but looking into the details it causes a significant complexity to the Talend job if you want to have a permanently frequently call for new tasks and also a fail save communication.
+
+This is how a Talend job looks before to fetch and lock tasks and complete them
+![Talend job design working with external task before](https://github.com/jlolling/talendcomp_tCamundaExtTask/blob/master/doc/tCamundaExtTask_real_live_job_before.png)
+
