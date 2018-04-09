@@ -16,4 +16,4 @@ The retry function and the repeat function is also included.
 |Complete       |tCamundaExtTaskComplete    |
 |Failure        |tCamundaExtTaskFailure     |
 |BPMN Error     |tCamundaExtTaskBpmnError   |
-|unlock         |tCamundaExtTaskUnlock      |
+|Unlock         |tCamundaExtTaskUnlock      |
