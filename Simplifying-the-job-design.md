@@ -9,4 +9,7 @@ The communication to Camunda BPMN related to external task is actually quite sim
 For every communication we have a dedicated component which includes all functionality.
 The extract variable function is integrated in the tCamundaExtTaskFetchAndLock component.
 The retry function and the repeat function is also included.
-||Kind of request||Component||
+
+|Kind of request|Component|
+---------------------------
+|Fetch and Lock | tCamundaExtTaskFetchAndLock|
