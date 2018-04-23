@@ -17,3 +17,5 @@ The retry function and the repeat function is also included.
 |Failure        |tCamundaExtTaskFailure     |
 |BPMN Error     |tCamundaExtTaskBpmnError   |
 |Unlock         |tCamundaExtTaskUnlock      |
+
+Because all components using the same http client connection, at the end of the job this connection needs to be closed with tCamundaExtTaskClose component.
